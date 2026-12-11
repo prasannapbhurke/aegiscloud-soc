@@ -9,7 +9,7 @@
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-SQLite-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-IsolationForest-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-Aligned-EE0000?style=for-the-badge)
-![License](https://img.shields.io/badge/License-Not%20Specified-lightgrey?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 [Overview](#project-overview) • [Features](#key-features) • [Screenshots](#screenshots-and-demo) • [Architecture](#system-architecture) • [Installation](#installation-and-setup) • [Usage](#usage-guide)
 
@@ -222,6 +222,7 @@ aegiscloud-soc/
 ├── screenshot_incident_feed.png      # Incident feed screenshot used in documentation/reports
 ├── college_logo.jpg                  # Logo asset used by generate_soc_project_report.py
 ├── .gitignore                        # Git ignore rules
+├── LICENSE                           # MIT License
 └── README.md                         # Project documentation
 ```
 
@@ -247,7 +248,6 @@ All tunable detection parameters and database paths are defined in `core/config.
 - Add a `requirements.txt` / `pyproject.toml` for single-command dependency installation.
 - Add automated unit and integration tests (e.g., `pytest`) covering `RuleEngine`, `MLAnomalyDetector`, and `SOAREngine`.
 - Support live ingestion connectors (AWS CloudTrail S3 polling, syslog/webhook listeners) alongside the built-in simulator.
-- Add a `LICENSE` file to explicitly define open-source usage terms.
 
 ---
 
@@ -263,7 +263,7 @@ All tunable detection parameters and database paths are defined in `core/config.
 
 ## License
 
-No `LICENSE` file is currently included in this repository. All rights remain with the author until a license is added.
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
 ---
 
